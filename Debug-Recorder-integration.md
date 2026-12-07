@@ -9,7 +9,7 @@ This integration is optional. When Dxcufgb's Debug Recorder is installed and a G
 - **General:** ready, GM, responsible GM, secure context, panel open, number of bars, combats switched, export version
 - **Library counts:** folders and suggested folders; playlists by source (Spotify, YouTube, YouTube Music, invalid) and by kind; playlists not shuffled or with their own volume; built-in, custom, non-empty and sequence scenarios; bindings; combat automation (scenario, restore after combat)
 - **Playback state:** playing, list found, source and kind, scenario, paused, skip count, automatic, has previous, rotations
-- **Engine:** enabled, current backend / kind / started / paused / in step, volume, sync failures, last error
+- **Engine:** enabled, current backend / kind / started / paused / in step, has a song, volume, sync failures, last error
 - **YouTube player:** API loaded, player created, kind, wants to play, shuffle, errors in a row, last error code
 - **Spotify:** configured, connected, SDK loaded, player created, device ready, playing, warnings shown
 - **Scenes:** bound, no soundtrack, undecided, postponed
