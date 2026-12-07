@@ -20,7 +20,7 @@ When it starts, one of them is picked, either at random (never the same one twic
 
 ## Playing a scenario
 
-Click ▶ on a scenario (in the panel, or the scenario buttons in the Playlists tab bar) to play it for everyone. The panel also has:
+Click ▶ on a scenario (in the panel, or the scenario buttons in the Playlists tab bar) to play it for everyone. The Playlists tab bar and the panel show the scenario, the playlist and the current song. The panel also has:
 
 - pause,
 - next track,
