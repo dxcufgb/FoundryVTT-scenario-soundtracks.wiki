@@ -8,7 +8,7 @@ Spotify plays on each person's own account, so they hear the same playlist but m
 
 ## What players see
 
-The Playlists tab shows players which scenario and playlist is playing. Turn off **Configure Settings → Show players what is playing** to keep e.g. a "Boss fight" soundtrack a surprise (players then only see "Soundtrack playing").
+The Playlists tab bar shows players the scenario, the playlist and the current song, each on its own line. A line that is too long for the bar scrolls back and forth. Everyone sees the song their own browser is playing, so with shuffle (or Spotify) listeners can see different songs. Turn off **Configure Settings → Show players what is playing** to keep e.g. a "Boss fight" soundtrack a surprise (players then only see "Soundtrack playing").
 
 ## Volume
 
